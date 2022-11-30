@@ -1,4 +1,4 @@
-This page describes the Akurateco iOS SDK adapters.
+This page describes the TESS Payments iOS SDK adapters.
 
 # Adapters
 Adapter maps the raw Payment Platform API Action to the native iOS SDK method.
